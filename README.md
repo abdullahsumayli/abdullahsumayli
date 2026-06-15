@@ -4,6 +4,8 @@
 
 مؤسس NEURIX · مطور برمجيات متكامل · بانٍ لحلول الذكاء الاصطناعي والـ SaaS
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-sumayli/)
+
 ## About Me · نبذة عني
 
 I build bilingual (Arabic/English) SaaS products and AI-powered automation tools for the Saudi market. As the founder of NEURIX, a Saudi tech agency, I focus on shipping real-world products: real-estate AI agents, WhatsApp automation systems, and data tools.
@@ -48,3 +50,7 @@ I build bilingual (Arabic/English) SaaS products and AI-powered automation tools
 ![Abdullah's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdullahsumayli&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahsumayli&layout=compact&theme=tokyonight)
+
+## Connect · تواصل
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah%20Sumayli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-sumayli/)
