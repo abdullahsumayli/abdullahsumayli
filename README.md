@@ -33,15 +33,15 @@ I build bilingual (Arabic/English) SaaS products and AI-powered automation tools
 
 ## Featured Projects · مشاريع مميزة
 
-**MQAI** — Multi-tenant SaaS for Saudi real-estate offices, with an AI WhatsApp agent powered by WAHA. `TypeScript / Next.js`
+**MQAI** (private) — Multi-tenant SaaS for Saudi real-estate offices, with an AI WhatsApp agent powered by WAHA. `TypeScript / Next.js`
 
-**cross-border-closing-agent** — Bilingual closing agent that helps Saudi brokers respond to foreign inquiries in their own language. `TypeScript`
+**[cross-border-closing-agent](https://github.com/abdullahsumayli/cross-border-closing-agent)** — Bilingual closing agent that helps Saudi brokers respond to foreign inquiries in their own language. `TypeScript`
 
-**NEURIX** — Bilingual (Arabic/English) company website. `HTML / CSS / JS`
+**[NEURIX](https://github.com/abdullahsumayli/neurix)** — Bilingual (Arabic/English) company website. `HTML / CSS / JS`
 
-**datapurity** — Data quality and cleaning tooling. `Python`
+**[datapurity](https://github.com/abdullahsumayli/datapurity)** — Data quality and cleaning tooling. `Python`
 
-**vcp-finviz-scanner** — Market scanner built on top of Finviz data. `Python`
+**[vcp-finviz-scanner](https://github.com/abdullahsumayli/vcp-finviz-scanner)** — Market scanner built on top of Finviz data. `Python`
 
 ## GitHub Stats · إحصائيات
 
